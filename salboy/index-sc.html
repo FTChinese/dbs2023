@@ -104,6 +104,10 @@
     }
     </script>
     
+
+    <style>
+      .external-site-notice { position: fixed; z-index: 99999; left: 50%; top: 24px; transform: translateX(-50%); max-width: calc(100vw - 32px); padding: 14px 20px; background: rgba(51, 51, 51, .96); color: #fff; font: 16px/1.5 Arial, sans-serif; text-align: center; box-shadow: 0 4px 18px rgba(0,0,0,.25); border-radius: 3px; }
+    </style>
   </head>
   
   <body class="htsi">
@@ -290,7 +294,7 @@
                   <img src="/salboy/img/Body-1-CityNobu.jpg" data-aos="zoom-in" alt="Aerial view of the Manchester skyline at dusk, showing the illuminated clock tower of Manchester Town Hall in the foreground and modern glass skyscrapers rising in the background.">
                 </div>
 
-                <p>2020 年起，爱彼、路易·威登、亚马逊等巨头相继进驻；2026 年，英国首相在曼彻斯特启用新的政府办公点——“北方唐宁街 10 号”。在众多落户曼彻斯特的重磅项目中，最引人瞩目的当属曼彻斯特 Nobu 公寓。该项目由屡获殊荣的房地产开发商 Salboy 开发，也是国际奢华酒店及餐饮品牌 Nobu 在英国推出的首个同类项目。项目计划于 2032 年竣工，届时这座高 246 米的大厦将刷新曼彻斯特的天际线，大厦将内设 452 套住宅、拥有 160 间客房的 Nobu 酒店以及 Nobu 餐厅，餐厅位于大厦底部列入历史建筑保护名录的维多利亚时代铁路拱廊内。Quek 评价道：“这彰显了曼彻斯特的独特魅力。”</p>
+                <p>2020 年起，爱彼、路易·威登、亚马逊等巨头相继进驻；2026 年，英国首相在曼彻斯特启用新的政府办公点——“北方唐宁街 10 号”。在众多落户曼彻斯特的重磅项目中，最引人瞩目的当属<a class="external-site-link" href="https://noburesidencesmanchester.com/" target="_blank" rel="noopener">曼彻斯特 Nobu 公寓</a>。该项目由屡获殊荣的房地产开发商 Salboy 开发，也是国际奢华酒店及餐饮品牌 Nobu 在英国推出的首个同类项目。项目计划于 2032 年竣工，届时这座高 246 米的大厦将刷新曼彻斯特的天际线，大厦将内设 452 套住宅、拥有 160 间客房的 Nobu 酒店以及 Nobu 餐厅，餐厅位于大厦底部列入历史建筑保护名录的维多利亚时代铁路拱廊内。Quek 评价道：“这彰显了曼彻斯特的独特魅力。”</p>
 
                 <p>工业遗产与日式美学亦于建筑内部碰撞交融——Bowler James Brindley 工作室糅合简约设计与精湛工艺，悉心打造雅致空间。工作室联合创始人 Stephen Crawley 表示：“Nobu 的理念与我们的设计哲学深度契合，都是忠于材质本色，打造纯粹的室内美学。”</p>
 
@@ -1169,6 +1173,21 @@
       </div>
     </div>
   
-  <script>window.__CF$cv$params={r:'a669db660915e37d',t:'MTc5NjcxMjg0OA==',u:'01a1d42300d9756c88b75f8c34d2f34c',ut:'Cor3KDLZ571kECroLLQoeExOyIfuSjqSemZ8j7CcLtMCJkpgKaVtz_urbz9OgM3X4l34RbK9BREgk1viZsNAjPfnR-OGw8PxfZXBEeD9ZcnivKh2VTescpcEUzVn-qRGaZrlwR-mLG4P2qC8SmpxaIJwAuNCnyAHVtdG18aVmhyVo8pHWm87BrEtHCSwgJq6VQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a669db660915e37d',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+  <script>window.__CF$cv$params={r:'a669db660915e37d',t:'MTc5NjcxMjg0OA==',u:'01a1d42300d9756c88b75f8c34d2f34c',ut:'Cor3KDLZ571kECroLLQoeExOyIfuSjqSemZ8j7CcLtMCJkpgKaVtz_urbz9OgM3X4l34RbK9BREgk1viZsNAjPfnR-OGw8PxfZXBEeD9ZcnivKh2VTescpcEUzVn-qRGaZrlwR-mLG4P2qC8SmpxaIJwAuNCnyAHVtdG18aVmhyVo8pHWm87BrEtHCSwgJq6VQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a669db660915e37d',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script>
+    <script>
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest && event.target.closest('a.external-site-link');
+        if (!link) return;
+        event.preventDefault();
+        var notice = document.createElement('div');
+        notice.className = 'external-site-notice';
+        notice.setAttribute('role', 'status');
+        notice.textContent = '\u60a8\u5373\u5c06\u79bb\u5f00FT\u4e2d\u6587\u7f51\uff0c\u524d\u5f80\u4e0eFT\u65e0\u5173\u7684\u7b2c\u4e09\u65b9\u7f51\u7ad9\u3002';
+        document.body.appendChild(notice);
+        window.open(link.href, '_blank', 'noopener');
+        window.setTimeout(function () { notice.remove(); }, 3500);
+      });
+    </script>
+  </body>
   
 </html>
